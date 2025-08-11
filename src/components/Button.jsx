@@ -1,5 +1,5 @@
-const Button = () => {
-  return <button className="todo-button">Add Todo</button>;
+const Button = ({ text }) => {
+  return <button className="todo-button">{text}</button>;
 };
 
 export default Button;

@@ -1,9 +1,9 @@
-const TodoItem = () => {
+const TodoItem = ({ text }) => {
   return (
     <li className="todo-item">
       <span>
         <input type="checkbox" />
-        <span className="todo-item-text">Eat</span>
+        <span className="todo-item-text">{text}</span>
       </span>
       <p>...</p>
     </li>

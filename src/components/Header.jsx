@@ -1,5 +1,5 @@
-const header = () => {
-  return <h1>Todo</h1>;
+const header = ({ title }) => {
+  return <h1>{title}</h1>;
 };
 
 export default header;
